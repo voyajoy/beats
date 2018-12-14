@@ -1,7 +1,6 @@
 # Directories
 /.vagrant
 /.idea
-/.vscode
 /build
 /*/data
 /*/logs
@@ -33,3 +32,5 @@ beat.db
 *.test
 *.prof
 *.pyc
+config.bat
+node_modules
